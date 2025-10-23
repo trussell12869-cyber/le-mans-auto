@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeMans Auto</title>
+    <style>
+        /* Reset & basic styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        body { background-color: #f9f9f9; color: #222; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+
+        /* Header */
+        header { background: #111; color: #fff; padding: 20px 0; text-align: center; }
+        nav { display: flex; justify-content: center; gap: 30px; margin-top: 10px; }
+        nav a { color: #fff; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #f39c12; }
+
+        /* Sections */
+        section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+        h1, h2 { margin-bottom: 20px; text-align: center; }
+        p { margin-bottom: 15px; }
+
+        /* Services */
+        .services-container { display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; }
+        .service { background: #fff; padding: 20px; border-radius: 10px; flex: 1 1 250px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); text-align: center; }
+
+        /* Gallery */
+        .gallery-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .gallery-container img { width: 300px; border-radius: 10px; }
+
+        /* Contact Form */
+        form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto; }
+        input, textarea { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px; border: none; background: #111; color: #fff; cursor: pointer; border-radius: 5px; transition: background 0.3s; }
+        button:hover { background: #f39c12; }
+
+        /* Footer */
+        footer { background: #111; color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .services-container, .gallery-container { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>LeMans Auto</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to LeMans Auto</h2>
+        <p>Your trusted car mechanic for all makes and models. We provide fast, reliable, and professional automotive services to keep your vehicle running smoothly.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services-container">
+            <div class="service">
+                <h3>Engine Repair</h3>
+                <p>Expert engine diagnostics and repairs for all car types.</p>
+            </div>
+            <div class="service">
+                <h3>Oil Change</h3>
+                <p>Quick and affordable oil change services to keep your engine healthy.</p>
+            </div>
+            <div class="service">
+                <h3>Brake Services</h3>
+                <p>Brake inspection, replacement, and repair to ensure safety.</p>
+            </div>
+            <div class="service">
+                <h3>General Maintenance</h3>
+                <p>Comprehensive checkups and routine maintenance to prolong your car’s life.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-container">
+            <img src="https://via.placeholder.com/300x200?text=Car+Repair+1" alt="Car Repair 1">
+            <img src="https://via.placeholder.com/300x200?text=Car+Repair+2" alt="Car Repair 2">
+            <img src="https://via.placeholder.com/300x200?text=Car+Repair+3" alt="Car Repair 3">
+            <img src="https://via.placeholder.com/300x200?text=Car+Repair+4" alt="Car Repair 4">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 LeMans Auto. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
